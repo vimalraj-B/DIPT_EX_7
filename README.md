@@ -46,7 +46,7 @@ Software Requirements:
 
 ### Step 1 : Load the image using imread() from cv2 module and Convert the image to grayscale
 
-```
+```python
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -61,7 +61,7 @@ plt.axis('on')
 
 ```
 ### Step 2 : Using Canny operator from cv2, detect the edges of the image
-```
+```python
 edges = cv2.Canny(gray_image, 50, 150)  # Canny edge detection with threshold values 50 and 150
 # Canny Edge Detector output
 plt.imshow(edges, cmap='gray')
@@ -69,12 +69,12 @@ plt.title("Canny Edge Detector")
 plt.axis('on')
 ```
 ### Step 3 : Using the HoughLinesP(), detect line coordinates for every point in the image
-```
+```python
 # The parameters of HoughLinesP are: image, resolution, threshold, minLineLength, maxLineGap
 lines = cv2.HoughLinesP(edges, 1, np.pi / 180, 100, minLineLength=50, maxLineGap=10)
 ```
 ### Step 4 : Using a for loop, draw the lines on the original image using the detected coordinates
-```
+```python
 # The lines variable contains the endpoints of the detected lines
 for line in lines:
     x1, y1, x2, y2 = line  # Unpacking the line coordinates
