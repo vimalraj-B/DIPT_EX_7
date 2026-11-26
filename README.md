@@ -91,9 +91,13 @@ plt.axis('off')
 <br><img width="400" height="437" alt="image" src="https://github.com/user-attachments/assets/da7ae616-6a68-4bbd-ab26-e803f1f64ce7" /></br>
 
 <img width="357" height="437" alt="image" src="https://github.com/user-attachments/assets/5fbf3647-89d2-4f69-87e0-6f90abb6569d" />
+
 ### Step 2 : Using Canny operator from cv2, detect the edges of the image
+
 <img width="365" height="432" alt="image" src="https://github.com/user-attachments/assets/0a919eca-b981-43a7-9baa-ba3f45021116" />
+
 ### Step 4 : Using a for loop, draw the lines on the original image using the detected coordinates
+
 <img width="363" height="435" alt="image" src="https://github.com/user-attachments/assets/e4a49a6e-8ff1-4b7b-9349-15d2e414dd2e" />
 
 
